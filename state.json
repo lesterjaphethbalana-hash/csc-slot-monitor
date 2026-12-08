@@ -1,9 +1,9 @@
 {
  "session_flagged": false,
  "last_ok": "2026-12-09 07:45 PHT",
- "blocked_flagged": false,
+ "blocked_flagged": true,
  "availability": {},
- "last_run": "2026-12-09 07:45 PHT",
- "last_status": "ok",
- "blocked_date": "2026-12-07"
+ "last_run": "2026-12-09 07:51 PHT",
+ "last_status": "error",
+ "blocked_date": "2026-12-09"
 }
